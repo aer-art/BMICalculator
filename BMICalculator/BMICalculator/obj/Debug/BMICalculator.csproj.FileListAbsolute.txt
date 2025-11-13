@@ -1,0 +1,14 @@
+D:\Visual Studio Files\BMICalculator\BMICalculator\bin\Debug\BMICalculator.exe.config
+D:\Visual Studio Files\BMICalculator\BMICalculator\bin\Debug\BMICalculator.exe
+D:\Visual Studio Files\BMICalculator\BMICalculator\bin\Debug\BMICalculator.pdb
+D:\Visual Studio Files\BMICalculator\BMICalculator\bin\Debug\ReaLTaiizor.dll
+D:\Visual Studio Files\BMICalculator\BMICalculator\bin\Debug\ReaLTaiizor.xml
+D:\Visual Studio Files\BMICalculator\BMICalculator\obj\Debug\BMICalculator.csproj.AssemblyReference.cache
+D:\Visual Studio Files\BMICalculator\BMICalculator\obj\Debug\BMICalculator.Form1.resources
+D:\Visual Studio Files\BMICalculator\BMICalculator\obj\Debug\BMICalculator.Properties.Resources.resources
+D:\Visual Studio Files\BMICalculator\BMICalculator\obj\Debug\BMICalculator.csproj.GenerateResource.cache
+D:\Visual Studio Files\BMICalculator\BMICalculator\obj\Debug\BMICalculator.csproj.CoreCompileInputs.cache
+D:\Visual Studio Files\BMICalculator\BMICalculator\obj\Debug\BMICalcu.3A0B71C9.Up2Date
+D:\Visual Studio Files\BMICalculator\BMICalculator\obj\Debug\BMICalculator.exe
+D:\Visual Studio Files\BMICalculator\BMICalculator\obj\Debug\BMICalculator.pdb
+D:\Visual Studio Files\BMICalculator\BMICalculator\obj\Debug\BMICalculator.exe.config
